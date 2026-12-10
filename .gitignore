@@ -2,6 +2,7 @@
 /config.php
 /config.local.php
 /.env
+/docs/submission/
 
 # Dependencies restored with Composer.
 /vendor/
