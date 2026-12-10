@@ -1,0 +1,21 @@
+# Private configuration: never commit real credentials or keys.
+/config.php
+/config.local.php
+/.env
+
+# Dependencies restored with Composer.
+/vendor/
+
+# Runtime logs and OS noise.
+*.log
+/logs/
+/error.log
+/php/error.log
+/scripts/*.log
+Thumbs.db
+.DS_Store
+
+# Editor and tooling state.
+/.idea/
+/.vscode/
+*.code-workspace
