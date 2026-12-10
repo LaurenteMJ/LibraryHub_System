@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-label="A brass shield with a keyhole resting against library books, with a key and a padlock">
+  <defs>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e3ae63"/>
+      <stop offset="1" stop-color="#b4762f"/>
+    </linearGradient>
+    <linearGradient id="sage" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9ac7ae"/>
+      <stop offset="1" stop-color="#5f967d"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9dc4dc"/>
+      <stop offset="1" stop-color="#4d84a8"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6e8cf"/>
+      <stop offset="1" stop-color="#dcb97f"/>
+    </linearGradient>
+  </defs>
+
+  <g fill="none" stroke="#f2e4cc" stroke-linecap="round">
+    <path d="M520 520V180a270 270 0 0 1 540 0v340" stroke-width="2" opacity=".13"/>
+    <path d="M640 430h420" stroke-width="8" opacity=".14"/>
+    <path d="M700 330h360" stroke-width="8" opacity=".1"/>
+  </g>
+
+  <!-- shelf books -->
+  <g opacity=".85">
+    <rect x="600" y="352" width="28" height="82" rx="5" fill="url(#blue)"/>
+    <rect x="634" y="338" width="24" height="96" rx="4" fill="#e8d5b5"/>
+    <rect x="664" y="360" width="32" height="74" rx="5" fill="url(#sage)"/>
+    <rect x="702" y="344" width="24" height="90" rx="4" fill="#d9a35c"/>
+    <rect x="732" y="332" width="30" height="102" rx="5" fill="url(#brass)"/>
+    <rect x="1008" y="348" width="26" height="86" rx="4" fill="#e8d5b5"/>
+    <rect x="1040" y="336" width="30" height="98" rx="5" fill="url(#blue)"/>
+    <rect x="1076" y="356" width="24" height="78" rx="4" fill="url(#sage)"/>
+  </g>
+
+  <!-- central glow -->
+  <circle cx="880" cy="290" r="180" fill="#c98a3c" opacity=".09"/>
+  <circle cx="880" cy="290" r="140" fill="#c98a3c" opacity=".06"/>
+
+  <!-- shield -->
+  <g transform="translate(880 150)">
+    <path d="M0 34 104 0c34 88 34 176 0 264-34 34-70 52-104 64-34-12-70-30-104-64-34-88-34-176 0-264Z" transform="translate(0 0)" fill="url(#shield)"/>
+    <path d="M0 34 104 0c34 88 34 176 0 264-34 34-70 52-104 64-34-12-70-30-104-64-34-88-34-176 0-264Z" fill="none" stroke="url(#brass)" stroke-width="10"/>
+    <circle cx="0" cy="152" r="40" fill="#123a5c"/>
+    <path d="M-12 168l10 52h4l10-52z" fill="#123a5c"/>
+    <circle cx="0" cy="148" r="12" fill="#f6e8cf" opacity=".55"/>
+    <path d="M-70 44c18-10 38-16 58-18" stroke="#fff7e8" stroke-width="8" stroke-linecap="round" fill="none" opacity=".5"/>
+  </g>
+
+  <!-- key -->
+  <g transform="translate(1040 330) rotate(24)">
+    <circle cx="0" cy="0" r="34" fill="none" stroke="#e3ae63" stroke-width="14"/>
+    <rect x="30" y="-7" width="130" height="14" rx="7" fill="#e3ae63"/>
+    <rect x="126" y="6" width="16" height="34" rx="6" fill="#e3ae63"/>
+    <rect x="96" y="6" width="16" height="24" rx="6" fill="#e3ae63"/>
+  </g>
+
+  <!-- padlock -->
+  <g transform="translate(642 404)">
+    <rect x="0" y="26" width="92" height="70" rx="14" fill="#123a5c"/>
+    <path d="M18 26V16a28 28 0 0 1 56 0v10" fill="none" stroke="#e8d5b5" stroke-width="9"/>
+    <circle cx="46" cy="58" r="9" fill="#e3ae63"/>
+    <rect x="42" y="62" width="8" height="18" rx="4" fill="#e3ae63"/>
+  </g>
+
+  <!-- light rays -->
+  <g stroke="#f2e4cc" stroke-linecap="round" opacity=".18">
+    <path d="M880 92V56" stroke-width="5"/>
+    <path d="M972 120l24-26" stroke-width="5"/>
+    <path d="M788 120l-24-26" stroke-width="5"/>
+    <path d="M1010 220h36" stroke-width="5"/>
+    <path d="M750 220h-36" stroke-width="5"/>
+  </g>
+
+  <g fill="#f0dfc4">
+    <circle cx="620" cy="170" r="4" opacity=".4"/>
+    <circle cx="1165" cy="210" r="5" opacity=".32"/>
+    <circle cx="1190" cy="166" r="3" opacity=".26"/>
+  </g>
+</svg>
